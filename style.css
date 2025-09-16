@@ -1,0 +1,27 @@
+h1{
+    background-color:#dff5f5 ;
+    color:#3f80eb;
+    text-align: right;
+}
+a{ color: yellow;}
+a:hover{
+    color: indigo;
+    background-color: aqua;
+}
+a:active{
+    color: greenyellow;
+    background-color: tomato;
+}
+body{
+    background-image: url(img/konstig.jpg);
+    display: flex;
+    flex-direction: column;
+}
+ul{
+    background-color: #191970;
+}
+
+img{
+    max-width: 300px;
+    max-height: 350px;
+}
